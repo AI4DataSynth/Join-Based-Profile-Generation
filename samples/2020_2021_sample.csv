@@ -1,0 +1,11 @@
+rcid,post_date,job_id,company,country,state,role_k1500_v2,role_k17000_v3,metro_area,onet_code,salary,salary_min,salary_max,salary_predicted,remove_date,ultimate_parent_rcid,ultimate_parent_company_name,remote_type,expected_hires,source_company_sites,source_linkedin,source_indeed,source_zhaopin,source_51job,source_liepin,source_other_aggregators,source_staffingfirms,source_regional_aggregators
+0,2020-12-24,5574047935,,Hong Kong,Central and Western,empty,Retail Customer Advisor,hong kong metropolitan area,41-2031.00,,,,,2021-06-24,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+0,2021-01-15,5574047931,,Hong Kong,Central and Western,empty,Retail Customer Advisor,hong kong metropolitan area,41-2031.00,,,,,2021-07-15,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+0,2021-01-22,5574047927,,Hong Kong,Central and Western,empty,Retail Customer Advisor,hong kong metropolitan area,41-2031.00,,,,,2021-07-22,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+0,2021-02-01,5549216294,,Singapore,empty,empty,Retail Customer Advisor,singapore metropolitan area,41-2031.00,117500,,,f,2021-08-01,,,Fully In Office,0.23806286015267533,f,f,f,f,f,f,t,f,f
+0,2021-02-05,5574047928,,Hong Kong,Central and Western,empty,Retail Customer Advisor,hong kong metropolitan area,41-2031.00,,,,,2021-08-05,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+0,2021-02-11,5574047934,,Hong Kong,Central and Western,empty,Retail Customer Advisor,hong kong metropolitan area,41-2031.00,,,,,2021-08-11,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+0,2021-02-11,5574047930,,Hong Kong,Central and Western,empty,Retail Customer Advisor,hong kong metropolitan area,41-2031.00,,,,,2021-08-11,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+0,2021-02-12,5574047933,,Hong Kong,Central and Western,empty,Retail Customer Advisor,hong kong metropolitan area,41-2031.00,,,,,2021-08-12,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+0,2021-02-12,5593952099,,Hong Kong,Central and Western,empty,Retail Customer Advisor,hong kong metropolitan area,41-2031.00,,,,,2021-08-12,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+0,2021-02-12,5593952085,,Hong Kong,Central and Western,empty,Retail Customer Advisor,hong kong metropolitan area,41-2031.00,,,,,2021-08-12,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f

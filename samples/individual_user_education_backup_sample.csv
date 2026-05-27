@@ -1,0 +1,11 @@
+user_id,university_name,rsid,education_number,startdate,enddate,degree,field,university_country,university_location
+1000000.0,Rowan-Cabarrus Community College,2556.0,1.0,,2011-01-01,Associate,,United States,
+1000001.0,,,2.0,2012-01-01,2017-01-01,Bachelor,,,
+1000001.0,St Mary's Anglican Girls' School,279634.0,1.0,2003-01-01,2007-01-01,High School,,Australia,"Karrinyup, Western Australia"
+1000004.0,University of Missouri-Columbia,153611.0,1.0,2016-01-01,2020-01-01,Bachelor,,United States,
+1000006.0,,,1.0,1994-01-01,2000-01-01,,Business,,
+1000006.0,Middlesbrough College,11439.0,2.0,2000-01-01,2003-01-01,,,United Kingdom,
+1000010.0,University of Cincinnati,151486.0,1.0,1981-01-01,1989-01-01,,,United States,
+1000012.0,,,1.0,2018-01-01,2025-01-01,,Architecture,,
+1000013.0,Messiah University,92725.0,1.0,2018-01-01,2021-01-01,Bachelor,Biology,United States,
+1000014.0,Illinois Eastern Community Colleges,20633.0,1.0,1997-01-01,1999-01-01,Associate,Business,United States,

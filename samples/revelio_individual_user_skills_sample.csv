@@ -1,0 +1,11 @@
+user_id,skill_raw,skill_source,skill_mapped
+1000000.0,biochemistry,p,biochemistry
+1000000.0,biotechnology,p,biotechnology
+1000000.0,cell biology,r,cell biology
+1000000.0,cell culture,r,cell culture
+1000000.0,chemistry,r,chemistry
+1000000.0,customer service,p,customer service
+1000000.0,data analysis,r,data analysis
+1000000.0,ab sciex 6500+,r,empty
+1000000.0,pcr,r,empty
+1000000.0,quant studio 6,r,empty

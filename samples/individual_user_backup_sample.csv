@@ -1,0 +1,11 @@
+user_id,fullname,f_prob,m_prob,white_prob,black_prob,api_prob,hispanic_prob,native_prob,multiple_prob,prestige,highest_degree,sex_predicted,ethnicity_predicted,profile_linkedin_url,user_location,user_country,updated_dt,numconnections
+1000000.0,Morgan Fabian,0.835,0.165,0.963,0.008,0.002,0.026,0.001,0.0,-0.359923767,Associate,F,White,linkedin.com/in/morgan-fabian-7466664a,"Kannapolis, North Carolina, United States",United States,2025-09-24,11
+1000001.0,Cally Dupe,1.0,0.0,0.584,0.002,0.08,0.001,0.002,0.331,0.6574907582,Bachelor,F,White,linkedin.com/in/cally-dupe-b24b1337,Greater Perth Area,Australia,2025-09-22,500
+1000004.0,Nathan Molle-Clark,0.003,0.997,0.957,0.021,0.001,0.0,0.002,0.019,0.7475874776,Bachelor,M,White,linkedin.com/in/nathanmolle-clark,"Columbia, Missouri, United States",United States,2025-11-03,246
+1000006.0,Imran Yasin,0.0,1.0,0.195,0.128,0.677,0.0,0.0,0.0,0.4160554845,,M,API,linkedin.com/in/imran-yasin-b056366b,"Middlesbrough, England, United Kingdom",United Kingdom,2025-10-24,85
+1000007.0,Naveen Reddy,0.225,0.775,0.039,0.0,0.959,0.002,0.0,0.0,0.05477861221,,M,API,linkedin.com/in/shivamogga,Greater Hyderabad Area,India,2023-06-21,238
+1000008.0,Robert Coffman,0.004,0.996,0.984,0.0,0.0,0.002,0.001,0.013,0.4937746649,,M,White,linkedin.com/in/robert-coffman-854a191a,"Huntington Beach, California, United States",United States,2025-09-30,4
+1000010.0,Brian Weatherford,0.004,0.996,0.995,0.002,0.0,0.0,0.0,0.003,0.798909211,,M,White,linkedin.com/in/brian-weatherford-1408b26,"New Orleans, Louisiana, United States",United States,2025-10-08,206
+1000012.0,joaquin mezquita,0.002,0.998,0.001,0.0,0.0,0.998,0.001,0.0,-0.1599252561,,M,Hispanic,linkedin.com/in/joaquin-mezquita-525bba181,Argentina,Argentina,2025-03-21,25
+1000013.0,Allie Houtz,0.937,0.063,0.997,0.0,0.0,0.0,0.0,0.003,-0.2527840207,Bachelor,F,White,linkedin.com/in/allison-houtz,"Spindale, North Carolina, United States",United States,2025-10-25,175
+1000014.0,Melvin Eubank,0.009,0.991,0.98,0.004,0.0,0.001,0.002,0.013,-0.2557663514,Associate,M,White,linkedin.com/in/melvin-eubank-346585b0,"Indian Trail, North Carolina, United States",United States,2025-10-15,67

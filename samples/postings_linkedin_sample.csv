@@ -1,0 +1,11 @@
+job_id,company,country,state,metro_area,role_k1500,role_k50,role_k150,job_category,salary,salary_min,salary_max,salary_predicted,post_date,remove_date,rcid,ultimate_parent_rcid,ultimate_parent_company_name
+2294330906,"ClearSlide, Inc.",Canada,Ontario,ottawa metropolitan area,product marketing,Product Manager,Product Manager,Sales,80330.26,,,t,2020-11-04,2020-12-31,1,21013947,BigTinCan Holdings Ltd.
+3979030178,Ajinga,China,Shanghai,shanghai metropolitan area,recruiting,Recruiter,Recruiter,Admin,50617.10,,,t,2024-07-17,2024-08-04,3,3,Ajinga
+3979030171,Ajinga,China,Shanghai,shanghai metropolitan area,client solutions,Sales Associate,Customer Success Specialist,Sales,57748.63,,,t,2024-07-17,2025-01-17,3,3,Ajinga
+4019065113,Ajinga,China,Shanghai,shanghai metropolitan area,talent acquisition coordinator,Recruiter,Recruiter,Admin,48885.59,,,t,2024-09-05,2025-03-05,3,3,Ajinga
+4071968920,Ajinga,China,Shanghai,shanghai metropolitan area,talent acquisition coordinator,Recruiter,Recruiter,Admin,48925.40,,,t,2024-11-08,2024-11-21,3,3,Ajinga
+4075443262,Ajinga,China,Shanghai,shanghai metropolitan area,product marketing,Product Manager,Product Manager,Sales,27144.58,,,t,2024-11-12,,3,3,Ajinga
+2461506220,American University of Dubai,United Arab Emirates,Dubai,dubai metropolitan area,rn,Medical Rep,Medical Rep,Scientist,53982.11,,,t,2021-03-27,2021-05-23,6,6,American University of Dubai
+2433065977,American University of Dubai,United Arab Emirates,Dubai,dubai metropolitan area,rn,Medical Rep,Medical Rep,Scientist,55050.17,,,t,2021-03-31,2021-05-27,6,6,American University of Dubai
+2526076706,American University of Dubai,United Arab Emirates,Dubai,dubai metropolitan area,research,Scientist,Scientist,Scientist,62806.26,,,t,2021-04-26,2021-06-22,6,6,American University of Dubai
+2587267550,American University of Dubai,United Arab Emirates,Dubai,dubai metropolitan area,rn,Medical Rep,Medical Rep,Scientist,53689.01,,,t,2021-05-13,2021-07-09,6,6,American University of Dubai
