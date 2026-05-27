@@ -1,0 +1,11 @@
+job_id,rcid,company,role_k1500_v2,role_k17000_v3,onet_code,country,state,metro_area,salary,salary_min,salary_max,salary_predicted,post_date,remove_date,ultimate_parent_rcid,ultimate_parent_company_name,remote_type,expected_hires,source_company_sites,source_linkedin,source_indeed,source_zhaopin,source_51job,source_liepin,source_other_aggregators,source_staffingfirms,source_regional_aggregators
+5557936368,0,,site reliability engineer,DevOps Engineering,15-1299.08,United States,Minnesota,minnesota nonmetropolitan area,85500,,,f,2020-06-17,2020-07-18,,,Fully In Office,0.275895573484941,f,f,f,f,f,f,t,f,f
+5574047935,0,,empty,Retail Customer Advisor,41-2031.00,Hong Kong,Central and Western,hong kong metropolitan area,,,,,2020-12-24,2021-06-24,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+5574047931,0,,empty,Retail Customer Advisor,41-2031.00,Hong Kong,Central and Western,hong kong metropolitan area,,,,,2021-01-15,2021-07-15,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+5574047927,0,,empty,Retail Customer Advisor,41-2031.00,Hong Kong,Central and Western,hong kong metropolitan area,,,,,2021-01-22,2021-07-22,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+5549216294,0,,empty,Retail Customer Advisor,41-2031.00,Singapore,empty,singapore metropolitan area,117500,,,f,2021-02-01,2021-08-01,,,Fully In Office,0.23806286015267533,f,f,f,f,f,f,t,f,f
+5574047928,0,,empty,Retail Customer Advisor,41-2031.00,Hong Kong,Central and Western,hong kong metropolitan area,,,,,2021-02-05,2021-08-05,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+5574047934,0,,empty,Retail Customer Advisor,41-2031.00,Hong Kong,Central and Western,hong kong metropolitan area,,,,,2021-02-11,2021-08-11,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+5574047930,0,,empty,Retail Customer Advisor,41-2031.00,Hong Kong,Central and Western,hong kong metropolitan area,,,,,2021-02-11,2021-08-11,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+5574047933,0,,empty,Retail Customer Advisor,41-2031.00,Hong Kong,Central and Western,hong kong metropolitan area,,,,,2021-02-12,2021-08-12,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f
+5593952099,0,,empty,Retail Customer Advisor,41-2031.00,Hong Kong,Central and Western,hong kong metropolitan area,,,,,2021-02-12,2021-08-12,,,Fully In Office,0.23524081794270688,f,f,f,f,f,f,t,f,f

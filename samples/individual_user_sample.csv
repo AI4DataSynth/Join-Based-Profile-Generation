@@ -1,0 +1,11 @@
+user_id,fullname,f_prob,m_prob,white_prob,black_prob,api_prob,hispanic_prob,native_prob,multiple_prob,prestige,highest_degree,sex_predicted,ethnicity_predicted,profile_linkedin_url,user_location,user_country,updated_dt,numconnections
+1000000,Morgan Fabian,0.835,0.165,0.963,0.008,0.002,0.026,0.001,0,-0.3610900647,Associate,F,White,linkedin.com/in/morgan-fabian-7466664a,"Kannapolis, North Carolina, United States",United States,2025-11-14,11
+1000001,Cally Dupe,1,0,0.584,0.002,0.08,0.001,0.002,0.331,0.6573512134,Bachelor,F,White,linkedin.com/in/cally-dupe-b24b1337,Greater Perth Area,Australia,2025-09-22,500
+1000004,Nathan Molle-Clark,0.003,0.997,0.957,0.021,0.001,0,0.002,0.019,0.7479943465,Bachelor,M,White,linkedin.com/in/nathanmolle-clark,"Columbia, Missouri, United States",United States,2025-11-10,246
+1000006,Imran Yasin,0,1,0.195,0.128,0.677,0,0,0,0.4168566026,,M,API,linkedin.com/in/imran-yasin-b056366b,"Middlesbrough, England, United Kingdom",United Kingdom,2025-11-02,84
+1000007,Naveen Reddy,0.225,0.775,0.039,0,0.959,0.002,0,0,0.04495451281,,M,API,linkedin.com/in/shivamogga,Greater Hyderabad Area,India,2023-06-21,238
+1000008,Robert Coffman,0.004,0.996,0.984,0,0,0.002,0.001,0.013,0.4973393844,,M,White,linkedin.com/in/robert-coffman-854a191a,"Huntington Beach, California, United States",United States,2025-09-30,4
+1000010,Brian Weatherford,0.004,0.996,0.995,0.002,0,0,0,0.003,0.8373213929,,M,White,linkedin.com/in/brian-weatherford-1408b26,"New Orleans, Louisiana, United States",United States,2025-11-16,206
+1000012,joaquin mezquita,0.002,0.998,0.001,0,0,0.998,0.001,0,-0.1652785512,,M,Hispanic,linkedin.com/in/joaquin-mezquita-525bba181,Argentina,Argentina,2025-03-21,25
+1000013,Allie Houtz,0.937,0.063,0.997,0,0,0,0,0.003,-0.2507170764,Bachelor,F,White,linkedin.com/in/allison-houtz,"Spindale, North Carolina, United States",United States,2025-11-12,176
+1000014,Melvin Eubank,0.009,0.991,0.98,0.004,0,0.001,0.002,0.013,-0.2541686033,Associate,M,White,linkedin.com/in/melvin-eubank-346585b0,"Indian Trail, North Carolina, United States",United States,2025-10-15,67
